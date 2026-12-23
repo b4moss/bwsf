@@ -34,3 +34,10 @@ app/dist/
 # Logs
 *.log
 *.log.*
+
+.output/
+dist/
+.nuxt/
+.smoke-tmp/
+.data/
+
