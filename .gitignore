@@ -17,3 +17,10 @@ app/dist/
 .vitepress/cache/
 .vitepress/dist/
 .vitepress/node_modules/
+
+.output/
+dist/
+*/dist/
+.nuxt/
+.smoke-tmp/
+.data/
