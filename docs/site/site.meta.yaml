@@ -1,0 +1,16 @@
+siteName: bwsf
+siteUrl: https://bwsf.oss.b4m.jp
+siteVersion: "0.16.0"
+description: Manage .env* and Terraform tfvars with Bitwarden CLI
+githubUrl: https://github.com/b4moss/bwsf
+footerText: "MIT License · 2026 Bicycle for Mind LLC."
+
+software:
+  name: bwsf
+  codeRepository: https://github.com/b4moss/bwsf
+  license: MIT
+  programmingLanguage: [Go]
+
+organization:
+  name: Bicycle for Mind LLC
+  url: https://b4m.co.jp/
